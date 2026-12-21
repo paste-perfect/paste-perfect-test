@@ -1,6 +1,6 @@
 {
   "repository": "paste-perfect/paste-perfect",
-  "sha": "40650537b90d29bf6da9a1536ff8f2ad35092f72",
+  "sha": "e77b9fe6eb78825d00570d41658aedae4bd52a1b",
   "target": "preview",
   "base": "/paste-perfect-test/",
   "version": "v2.10.13-rc.3"
